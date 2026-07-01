@@ -106,7 +106,7 @@ Fdata(FILE *fd, int u_chars, MD5_CTX *ctx)
 /* get the filename in the next field, prepend BaseDir and give back the result
    strings. The sustitute filename is return (the one with the suffix SUBSUFF) 
    if it exists and the qualifier contains CTM_Q_Name_Subst
-   NOTA: Buffer is already initialize with BaseDir, CatPtr is the insertion
+   NOTA: Buffer is already initialized with BaseDir, CatPtr is the insertion
    point on this buffer + the length test in Ffield() is enough for Fname() */
 
 u_char *

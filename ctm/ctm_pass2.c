@@ -42,7 +42,7 @@ Pass2(FILE *fd)
     GETFIELD(p,' '); if(strcmp("CTM_BEGIN",p)) WRONG
     GETFIELD(p,' '); if(strcmp(Version,p)) WRONG
     GETFIELD(p,' '); if(strcmp(Name,p)) WRONG
-    /* XXX Lookup name in /etc/ctm,conf, read stuff */
+    /* XXX Lookup name in /etc/ctm.conf, read stuff */
     GETFIELD(p,' '); if(strcmp(Nbr,p)) WRONG
     /* XXX Verify that this is the next patch to apply */
     GETFIELD(p,' '); if(strcmp(TimeStamp,p)) WRONG
